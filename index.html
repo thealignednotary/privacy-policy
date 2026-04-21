@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | The Aligned Notary, LLC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #637761;
+      --green-light: #8FA48D;
+      --green-pale: #EDF1EC;
+      --green-border: #C8D4C7;
+      --white: #FFFFFF;
+      --off-white: #F7F9F7;
+      --deep: #1E2A1D;
+      --muted: #5A6859;
+      --text: #2E3B2D;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--white);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: var(--green);
+      padding: 52px 40px 44px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgba(255,255,255,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.72);
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(30px, 5vw, 46px);
+      font-weight: 300;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .tagline {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-top: 12px;
+      font-weight: 300;
+    }
+
+    .header-rule {
+      width: 48px;
+      height: 1px;
+      background: rgba(255,255,255,0.3);
+      margin: 20px auto 0;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 60px 32px 80px;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--green-border);
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta span {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .intro {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--green);
+      line-height: 1.7;
+      margin-bottom: 52px;
+      padding-left: 22px;
+      border-left: 2px solid var(--green-light);
+    }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--deep);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 12px;
+      line-height: 1.85;
+    }
+
+    .data-list {
+      background: var(--off-white);
+      border: 1px solid var(--green-border);
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+
+    .data-item {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      border-bottom: 1px solid var(--green-border);
+      font-size: 14px;
+    }
+
+    .data-item:last-child { border-bottom: none; }
+
+    .data-label {
+      padding: 13px 18px;
+      background: var(--green-pale);
+      font-weight: 500;
+      color: var(--green);
+      border-right: 1px solid var(--green-border);
+      font-size: 13px;
+      letter-spacing: 0.03em;
+    }
+
+    .data-value {
+      padding: 13px 18px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .platform-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    .platform-table th {
+      text-align: left;
+      padding: 11px 16px;
+      background: var(--green);
+      color: rgba(255,255,255,0.85);
+      font-weight: 400;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .platform-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--green-border);
+      color: var(--text);
+      vertical-align: top;
+    }
+
+    .platform-table tr:nth-child(even) td {
+      background: var(--green-pale);
+    }
+
+    .highlight {
+      background: var(--green-pale);
+      border: 1px solid var(--green-border);
+      border-left: 3px solid var(--green);
+      padding: 18px 22px;
+      margin: 16px 0;
+      border-radius: 0 3px 3px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .highlight strong {
+      color: var(--deep);
+      font-weight: 500;
+    }
+
+    .arrow-list {
+      list-style: none;
+      margin: 14px 0;
+    }
+
+    .arrow-list li {
+      display: flex;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--green-border);
+      font-size: 14px;
+      color: var(--text);
+      align-items: flex-start;
+    }
+
+    .arrow-list li:last-child { border-bottom: none; }
+
+    .arrow-list li::before {
+      content: '→';
+      color: var(--green);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .arrow-list strong {
+      color: var(--deep);
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: var(--green);
+      color: #fff;
+      padding: 36px 40px;
+      margin-top: 52px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 3px;
+    }
+
+    .contact-box::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 100% 100%, rgba(255,255,255,0.06) 0%, transparent 60%);
+    }
+
+    .contact-box h2 {
+      color: #fff;
+      margin-bottom: 18px;
+      position: relative;
+    }
+
+    .contact-box h2::before {
+      background: rgba(255,255,255,0.4);
+    }
+
+    .contact-subtext {
+      color: rgba(255,255,255,0.65) !important;
+      font-size: 14px !important;
+      margin-bottom: 20px !important;
+      position: relative;
+    }
+
+    .contact-line {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      position: relative;
+    }
+
+    .contact-line .label {
+      color: rgba(255,255,255,0.6);
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      width: 60px;
+      flex-shrink: 0;
+    }
+
+    .contact-line a {
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.25);
+      padding-bottom: 1px;
+      transition: border-color 0.2s;
+    }
+
+    .contact-line a:hover { border-color: rgba(255,255,255,0.7); }
+
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: var(--green-border);
+      margin: 36px auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 32px 40px;
+      border-top: 1px solid var(--green-border);
+    }
+
+    footer p {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green-border);
+    }
+
+    a:hover { border-color: var(--green); }
+
+    @media (max-width: 560px) {
+      main { padding: 40px 20px 60px; }
+      header { padding: 36px 24px 32px; }
+      .data-item { grid-template-columns: 1fr; }
+      .data-label { border-right: none; border-bottom: 1px solid var(--green-border); }
+      .meta { flex-direction: column; gap: 4px; }
+      .contact-box { padding: 28px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="brand-name">The Aligned Notary, LLC</p>
+    <h1>Privacy Policy</h1>
+    <p class="tagline">Aligned with you, wherever you are</p>
+    <div class="header-rule"></div>
+  </header>
+
+  <main>
+
+    <div class="meta">
+      <span>Effective Date: April 2026</span>
+      <span>Florida-based · Serving Clients Worldwide</span>
+    </div>
+
+    <p class="intro">
+      Your trust means everything to me. This policy explains what personal information I collect, why I collect it, and how I protect it — in plain language, without the legal jargon.
+    </p>
+
+    <section>
+      <h2>Who I Am</h2>
+      <p>I'm Ariel, the sole owner and notary behind The Aligned Notary, LLC — a remote online notary (RON) business based in Florida, serving individual clients worldwide. I take your privacy seriously and handle your information with care.</p>
+    </section>
+
+    <section>
+      <h2>Information I Collect</h2>
+      <p>When you book or work with me, I may collect the following:</p>
+
+      <div class="data-list">
+        <div class="data-item">
+          <div class="data-label">Identity</div>
+          <div class="data-value">Full legal name, date of birth, government-issued photo ID</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Contact</div>
+          <div class="data-value">Email address, phone number, mailing address</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Documents</div>
+          <div class="data-value">Documents presented for notarization</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Payment</div>
+          <div class="data-value">Processed securely via Stripe — I never store your card details</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Session Data</div>
+          <div class="data-value">RON session recordings, stored by Notary Hub per Florida law</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Intake Forms</div>
+          <div class="data-value">Information submitted through JotForm at booking</div>
+        </div>
+        <div class="data-item">
+          <div class="data-label">Communications</div>
+          <div class="data-value">Booking details and messages via HoneyBook</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How I Use Your Information</h2>
+      <p>Your information is used solely to:</p>
+      <ul class="arrow-list">
+        <li><span>Verify your identity as required by Florida notary law</span></li>
+        <li><span>Complete and document your notarization session</span></li>
+        <li><span>Process your payment and send booking confirmations</span></li>
+        <li><span>Communicate with you about your appointment</span></li>
+        <li><span>Comply with legal recordkeeping requirements</span></li>
+      </ul>
+
+      <div class="highlight">
+        <p><strong>I do not sell, rent, or trade your personal information. Ever.</strong> Your data is used only to serve you.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Third-Party Platforms</h2>
+      <p>I use trusted platforms that maintain their own privacy practices. I encourage you to review each platform's privacy policy for full details on how they handle your data.</p>
+
+      <table class="platform-table">
+        <thead>
+          <tr>
+            <th>Platform</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Notary Hub</strong></td>
+            <td>RON session hosting &amp; recording storage</td>
+          </tr>
+          <tr>
+            <td><strong>HoneyBook</strong></td>
+            <td>Booking, contracts &amp; client communication</td>
+          </tr>
+          <tr>
+            <td><strong>JotForm</strong></td>
+            <td>Client intake forms</td>
+          </tr>
+          <tr>
+            <td><strong>Stripe</strong></td>
+            <td>Secure payment processing</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>RON Session Recordings</h2>
+      <p>Remote online notarization sessions are recorded as required by Florida law. These recordings are stored securely by Notary Hub and retained for a minimum of <strong>10 years</strong> in compliance with Florida Statutes §117.245.</p>
+
+      <div class="highlight">
+        <p><strong>Important:</strong> By proceeding with a RON session, you acknowledge and consent to being recorded as required by law.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Data Retention</h2>
+      <p>I retain your information only as long as necessary to meet legal and business obligations. Payment records are kept per IRS requirements. Session recordings are retained for 10 years per Florida statute.</p>
+      <p>You may request information about your data at any time by reaching out to me directly.</p>
+    </section>
+
+    <section>
+      <h2>Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul class="arrow-list">
+        <li><span><strong>Access</strong> the personal data I hold about you</span></li>
+        <li><span><strong>Request correction</strong> of any inaccurate information</span></li>
+        <li><span><strong>Request deletion</strong> of your data where not required by law</span></li>
+        <li><span><strong>Opt out</strong> of any non-essential communications</span></li>
+      </ul>
+      <p>To exercise any of these rights, contact me at <a href="mailto:ariel@thealignednotary.com">ariel@thealignednotary.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>Website &amp; Social Media</h2>
+      <p>My website may collect standard analytics data (page visits, device type, referral source) to improve your experience. This data is not used to identify individuals.</p>
+      <p>When you interact with me on social media platforms (Instagram, Facebook, TikTok, etc.), those platforms govern your data under their own privacy policies.</p>
+    </section>
+
+    <section>
+      <h2>Updates to This Policy</h2>
+      <p>I may update this policy from time to time. When I do, the revised date at the top of this page will reflect the change. Continued use of my services after updates constitutes your acceptance of the revised policy.</p>
+    </section>
+
+    <div class="contact-box">
+      <h2>Get in Touch</h2>
+      <p class="contact-subtext">Privacy questions, data requests, or concerns — I'm here.</p>
+      <div class="contact-line">
+        <span class="label">Email</span>
+        <a href="mailto:ariel@thealignednotary.com">ariel@thealignednotary.com</a>
+      </div>
+      <div class="contact-line">
+        <span class="label">Web</span>
+        <a href="https://linktree.com/thealignednotary" target="_blank">linktree.com/thealignednotary</a>
+      </div>
+      <div class="contact-line">
+        <span class="label">Entity</span>
+        <span style="color: #fff;">The Aligned Notary, LLC · Florida</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 The Aligned Notary, LLC · All rights reserved</p>
+    <p style="margin-top: 6px; opacity: 0.7;">Aligned with you, wherever you are</p>
+  </footer>
+
+</body>
+</html>
